@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:6e40c9,100:00c2ff&height=200&section=header&text=Jai%20Pandey&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Founder%20%26%20CEO%20%C2%B7%20MedFast&descSize=20&descAlignY=62" width="100%" alt="Jai Pandey" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A1f6feb%2C50%3A6e40c9%2C100%3A00c2ff&height=200&section=header&text=Jai%20Pandey&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Founder%20%26%20CEO%20%C2%B7%20MedFast&descSize=20&descAlignY=62" width="100%" alt="Jai Pandey" />
 
 <a href="https://ijaipandey.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Founder+%26+CEO+at+MedFast;Student-entrepreneur+in+Navi+Mumbai;Writer+at+JPZ+Reports;Building+faster+access+to+medicines" alt="Typing SVG" />
@@ -36,11 +36,12 @@ Most of what I build lives on the web: pages, small tools and experiments that s
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ijaipandey&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="GitHub trophies" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ijaipandey&theme=github_dark" alt="Contribution overview" width="98%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ijaipandey&bg_color=0D1117&color=58A6FF&line=6E40C9&point=ffffff&area=true&hide_border=true" alt="Activity graph" />
+  <img height="195em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ijaipandey&theme=github_dark&utcOffset=5.5" alt="Commits by time of day (IST)" />
+  <img height="195em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ijaipandey&theme=github_dark" alt="Repos per language" />
 </p>
 
 ---
@@ -76,4 +77,4 @@ Most of what I build lives on the web: pages, small tools and experiments that s
   <img src="https://komarev.com/ghpvc/?username=ijaipandey&label=Profile%20views&color=1f6feb&style=flat" alt="Profile views" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c2ff,50:6e40c9,100:1f6feb&height=120&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A00c2ff%2C50%3A6e40c9%2C100%3A1f6feb&height=120&section=footer" width="100%" alt="footer" />
