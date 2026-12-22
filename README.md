@@ -2,9 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A1f6feb%2C50%3A6e40c9%2C100%3A00c2ff&height=200&section=header&text=Jai%20Pandey&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Founder%20and%20CEO%20%C2%B7%20MedFast&descSize=20&descAlignY=62" width="100%" alt="Jai Pandey" />
 
-<a href="https://ijaipandey.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Founder+%26+CEO+at+MedFast;Student-entrepreneur+in+Navi+Mumbai;Writer+at+JPZ+Reports;Building+faster+access+to+medicines" alt="Typing SVG" />
-</a>
+<p align="center"><strong>Founder &amp; CEO at MedFast &nbsp;·&nbsp; Student-entrepreneur in Navi Mumbai &nbsp;·&nbsp; Writer at JPZ Reports</strong></p>
 
 ### Hey, I'm Jai
 
