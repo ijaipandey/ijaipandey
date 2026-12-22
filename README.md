@@ -27,7 +27,7 @@ Most of what I build lives on the web: pages, small tools and experiments that s
 ## 📊 GitHub at a glance
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ijaipandey&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=58A6FF&icon_color=6E40C9&text_color=c9d1d9&bg_color=0D1117" alt="Jai's GitHub stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ijaipandey&show_icons=true&hide_rank=true&hide_border=true&title_color=58A6FF&icon_color=6E40C9&text_color=c9d1d9&bg_color=0D1117" alt="Jai's GitHub stats" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ijaipandey&layout=compact&langs_count=8&hide_border=true&title_color=58A6FF&text_color=c9d1d9&bg_color=0D1117" alt="Top languages" />
 </p>
 
