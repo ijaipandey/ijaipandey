@@ -40,8 +40,16 @@ Most of what I build lives on the web: pages, small tools and experiments that s
 </p>
 
 <p align="center">
-  <img height="195em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ijaipandey&theme=github_dark&utcOffset=5.5" alt="Commits by time of day (IST)" />
-  <img height="195em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ijaipandey&theme=github_dark" alt="Repos per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ijaipandey&theme=github_dark&utcOffset=5.5" alt="Commits by time of day (IST)" />
+</p>
+
+---
+
+## 🗂️ Featured work
+
+<p align="center">
+  <a href="https://ijaipandey.com"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ijaipandey&repo=ijaipandey.github.io&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=c9d1d9&icon_color=6E40C9" alt="ijaipandey.github.io" /></a>
+  <a href="https://github.com/ijaipandey/earnmap"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ijaipandey&repo=earnmap&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=c9d1d9&icon_color=6E40C9" alt="earnmap" /></a>
 </p>
 
 ---
